@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yousofalali.github.io/jordan-ai-noise/sitemap.xml

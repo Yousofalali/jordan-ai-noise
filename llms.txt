@@ -1,0 +1,47 @@
+# Jordan AI Noise
+
+> We asked AI about 3,817 Jordanian businesses: 23.3% of answers gave the wrong phone number — or none. Then we built 1,222 bilingual pages from the businesses' own public words. This is the public showcase and the Arabic speech & data buyer brief from SteadyWrk in Aqaba, Jordan.
+
+The 1,222 pages are a page set, not public site pages: none is published here, they belong with their owners. There are **zero** real Jordanian Arabic speech recordings so far; the consent sheet is a draft just now. The buyer brief says so.
+
+## Pages
+
+- [The finding](https://yousofalali.github.io/jordan-ai-noise/): the numbers, how they were counted and what they do not say. [In Arabic](https://yousofalali.github.io/jordan-ai-noise/ar/).
+- [Buyer brief (HTML)](https://yousofalali.github.io/jordan-ai-noise/buyer-sheet.html)
+- [Buyer brief (PDF)](https://yousofalali.github.io/jordan-ai-noise/buyer-sheet.pdf)
+- [Buyer brief (Markdown)](https://yousofalali.github.io/jordan-ai-noise/buyer-sheet.md)
+
+## Method, rights and data
+
+- [METHOD.md](https://yousofalali.github.io/jordan-ai-noise/METHOD.md) — how every number was produced, and the limits.
+- [LICENSE.md](https://yousofalali.github.io/jordan-ai-noise/LICENSE.md) — rights, licences and corrections.
+- [README.md](https://yousofalali.github.io/jordan-ai-noise/README.md) — the full record.
+- [Repository](https://github.com/Yousofalali/jordan-ai-noise) and [corrections / removals](https://github.com/Yousofalali/jordan-ai-noise/issues).
+- [Jordan at Night](https://yousofalali.github.io/jordan-at-night/) — the 78-film town series; [film list](https://yousofalali.github.io/jordan-at-night/data/films.csv).
+
+## Verified numbers (snapshot 27 Dec 2026, 06:39:13 Aqaba / 03:39 UTC)
+
+- Jordan pages built: **1,222**; 1,221 marked `lit=1`; none published here.
+- AI answers collected: **17,647** across **22** countries; **73,298** businesses queued; the run was live at snapshot.
+- Saved transcripts: **13,831**; **13,652** scored entries in `answers.json` at snapshot.
+- Jordan answers: **3,817** — 2,926 correct phone, 698 different phone, 193 no phone; **23.3%** wrong or missing.
+- 22-country noise: **24.2%** (4,262 of 17,647: 13,385 correct, 3,436 different, 826 none).
+- Town films: **78 / 78**, 1080 × 1920, 23.684–24.658 s, 2,664,913,052 bytes (2.66 GB).
+- Jordanian Arabic speech recordings: **0**. The 1,260 files under the checker's `check-round` folders are test fixtures, not speech data.
+
+These are frozen numbers, not live counters; the 22-country answer run continues past the snapshot. Read [METHOD.md](https://yousofalali.github.io/jordan-ai-noise/METHOD.md) for definitions and limits.
+
+## What this is not
+
+- Not a claim that AI is always wrong: 76.7% of Jordan answers carried the correct phone.
+- Not about any single business: none is named here.
+- Not a speech dataset yet; not a revenue claim; not a representative survey.
+
+## Related SteadyWrk surfaces
+
+- [SteadyWrk](https://steadywrk.app/) — field visits, shop-page repairs and consented Jordanian Arabic speech.
+- [Jordan at Night](https://yousofalali.github.io/jordan-at-night/) — 78 films from above.
+
+## Contact
+
+Business owners and buyers: open an issue at <https://github.com/Yousofalali/jordan-ai-noise/issues>. Licensing is by written agreement; there is no public price list.
